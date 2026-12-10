@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: my-workspace-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm run start:backend
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGO_URI
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
