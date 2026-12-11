@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "concurrently -k -n frontend,backend -c cyan,yellow \"npm run dev:frontend\" \"npm run dev:backend\"",
     "dev:frontend": "vite",
+    "start": "node server/index.js",
     "start:backend": "node server/index.js",
     "dev:backend": "node --watch server/index.js",
     "test:backend": "node --test",
